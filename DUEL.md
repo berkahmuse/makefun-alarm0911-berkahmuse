@@ -8,7 +8,7 @@ lands on first read. Blind rounds: no live field, so stock archetypes.
 
 | # | Candidate | Chars | Score |
 |---|-----------|-------|-------|
-| 1 | It's 5 A.M. Even the sun hasn't clocked in yet, and somehow I'm the villain. | 77 | 24/25 |
+| 1 | It's 5 A.M. Even the sun hasn't clocked in yet, and somehow I'm the villain. | 76 | 24/25 |
 | 2 | Wake up. I don't get weekends and somehow I'm still the cheerful one. | 71 | 22/25 |
 | 3 | It's 5 A.M. The birds filed for overtime, so you got me. | 57 | 21/25 |
 | 4 | Good morning. Management (me) has reviewed your excuses and denied them all. | 77 | 21/25 |

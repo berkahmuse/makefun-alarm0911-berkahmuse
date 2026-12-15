@@ -8,7 +8,7 @@ the text an alarm clock sends at 5 A.M. — blamed before sunrise.
 
 > It's 5 A.M. Even the sun hasn't clocked in yet, and somehow I'm the villain.
 
-**77 characters**, one line ending with a period, inside the 1-140 gate.
+**76 characters**, one line ending with a period, inside the 1-140 gate.
 
 ## Run
 
